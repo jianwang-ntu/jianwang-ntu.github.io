@@ -30,9 +30,7 @@ function AcademicPagesHome() {
             <h2 id="interests-title">Research interests</h2>
             <a className="text-link" href="/agent_reliable.html">Research statement ↗</a>
           </div>
-          <p>I study <strong>reliable AI-assisted programming</strong> through two directions:{' '}
-            <a href="/agent_reliable.html#reusable-reasoning">learning reasoning strategies that transfer to unfamiliar programs</a>, and{' '}
-            <a href="/agent_reliable.html#reliable-coding-agents">building coding agents that remain dependable across extended tasks and changing contexts</a>.</p>
+          <p>My current research interests center around combining large language models with symbolic reasoning, an area called <em>neurosymbolic programming</em>, with applications in mathematical reasoning, clinical decision-making, and software engineering.</p>
           <figure className="research-overview formal-research-figure" aria-label="Reusable reasoning and reliable coding agents">
             <div className="linked-research-image formal-research-canvas">
               <a className="formal-research-open" href="/figures/agent-reliable/01-overview.png" target="_blank" rel="noreferrer" aria-label="Open the two-direction research overview at full size">
@@ -90,7 +88,7 @@ function AcademicPagesHome() {
 
 export default function Home() {
   return <div className="page">
-    <Seo title="Home" description="Jian Wang — PhD, NTU Singapore. Learning reusable reasoning for programming and building reliable coding agents for extended software tasks." path="/home" />
+    <Seo title="Home" description="Jian Wang — PhD, NTU Singapore. Neurosymbolic programming for mathematical reasoning, clinical decision-making, and software engineering." path="/home" />
     <Nav skipToContent /><AcademicPagesHome /><Footer />
   </div>;
 }

@@ -288,8 +288,9 @@ test('Primary statement navigation and homepage directions consistently target t
     assert.ok(home.includes(`href="/agent_reliable.html#${target}"`), target);
     assert.ok(statement.includes(`id="${target}"`), target);
   }
-  assert.match(home, /transfer to unfamiliar programs/);
-  assert.match(home, /extended tasks and changing contexts/);
+  assert.match(home, /combining large language models with symbolic reasoning/);
+  assert.match(home, /<em>neurosymbolic programming<\/em>/);
+  assert.match(home, /mathematical reasoning, clinical decision-making, and software engineering/);
   assert.match(statement, /My long-term goal is/);
   assert.doesNotMatch(home, /learn formal reasoning|preserving guarantees through change/);
 });
