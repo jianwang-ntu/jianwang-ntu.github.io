@@ -26,6 +26,8 @@ export default function ApHead({ sub, sidebar = false }) {
       <nav className="ap-page-links" aria-label="Profile links">
         <a href="mailto:jian004@e.ntu.edu.sg">Email</a>
         <a href="https://scholar.google.com/citations?hl=en&user=GAe_mJUAAAAJ" target="_blank" rel="noreferrer">Google Scholar</a>
+        <a href="https://orcid.org/0000-0002-0393-3709" target="_blank" rel="me noreferrer">ORCID</a>
+        <a href="https://dblp.org/pid/39/449-67.html" target="_blank" rel="me noreferrer">DBLP</a>
         <a href="https://github.com/jianwang-ntu" target="_blank" rel="noreferrer">GitHub</a>
         <a href="https://twitter.com/jornbowrl" target="_blank" rel="noreferrer">Twitter</a>
         <a href="/data/Jian_Wang_CV_Academic_202610.pdf" target="_blank" rel="noreferrer">CV</a>
